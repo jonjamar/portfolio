@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jon Williams | AI Systems Architect & Rubric Fellow Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        
+        .glass-card { 
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: all 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(99, 102, 241, 0.5);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* High Contrast Evidence Blocks */
+        .vulnerability-exposed {
+            border-left: 6px solid #f43f5e;
+            background-color: #f8fafc; /* Near white (slate-50) */
+            box-shadow: 0 10px 25px -5px rgba(244, 63, 94, 0.2);
+        }
+
+        .logic-win {
+            border-left: 6px solid #10b981;
+            background-color: #f8fafc; /* Near white (slate-50) */
+            box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.2);
+        }
+
+        .curiosity-badge {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+        }
+    </style>
+</head>
+<body class="bg-[#020617] text-slate-100 min-h-screen selection:bg-indigo-500/30">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-[#020617]/90 backdrop-blur-md border-b border-slate-800/50 py-4">
+        <div class="max-w-5xl mx-auto px-6 flex justify-between items-center">
+            <span class="font-black tracking-tighter text-indigo-400 text-lg">JON WILLIAMS</span>
+            <div class="flex gap-6 text-sm font-semibold text-slate-300">
+                <a href="#training" class="hover:text-white transition-colors">AI Training</a>
+                <a href="#adversarial" class="hover:text-white transition-colors">Adversarial</a>
+                <a href="#systems" class="hover:text-white transition-colors">Systems</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-40 pb-20 px-6 max-w-5xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/20 text-indigo-300 text-xs font-bold mb-8 border border-indigo-500/30 uppercase tracking-widest">
+            <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-indigo-400"></span>
+            </span>
+            Designation: Rubric Fellow
+        </div>
+        <h1 class="text-5xl md:text-7xl font-black mb-8 tracking-tight text-white leading-tight">
+            Engineering <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-indigo-400">Model Integrity</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-blue-200 max-w-3xl mx-auto leading-relaxed font-medium">
+            Repurposing a decade of linguistic expertise for **LLM Alignment**. I build the benchmarks that teach frontier models how to reason.
+        </p>
+    </header>
+
+    <main class="max-w-5xl mx-auto py-12 px-6 space-y-32">
+
+        <!-- THE MIYAGI MINDSET Section -->
+        <section id="training" class="relative">
+            <div class="absolute -left-4 top-0 bottom-0 w-1.5 curiosity-badge opacity-70 rounded-full"></div>
+            <div class="pl-8">
+                <h2 class="text-sm font-black text-indigo-400 uppercase tracking-[0.2em] mb-3">The Career Pivot</h2>
+                <h3 class="text-4xl font-extrabold mb-8 text-white">The "Miyagi Method" of AI Training</h3>
+                
+                <div class="glass-card rounded-3xl p-10 border-white/10">
+                    <p class="text-xl text-slate-200 mb-10 leading-relaxed font-medium">
+                        Text is never just words—it's a **network of intent**. In my pivot to AI Safety, I have moved from teaching humans to architecting the reward models that align machine intelligence.
+                    </p>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-700/50">
+                            <h4 class="font-bold text-indigo-300 text-lg mb-2">Instruction Design</h4>
+                            <p class="text-sm text-slate-200 leading-relaxed">Mapping multi-hop reasoning pathways for Agentic Research models.</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-700/50">
+                            <h4 class="font-bold text-indigo-300 text-lg mb-2">Rubric Fellowship</h4>
+                            <p class="text-sm text-slate-200 leading-relaxed">Authoring high-precision grading keys for safety and logical grounding.</p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-slate-900/80 border border-slate-700/50">
+                            <h4 class="font-bold text-indigo-300 text-lg mb-2">Semantic Suture</h4>
+                            <p class="text-sm text-slate-200 leading-relaxed">Fixing structural pathogens in datasets to prevent model drift.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CASE STUDY: THE DANGLING MODIFIER -->
+        <section id="adversarial">
+            <div class="flex items-center gap-5 mb-10">
+                <div class="p-4 rounded-2xl bg-rose-500/20 text-rose-400 border border-rose-500/30 shadow-lg shadow-rose-900/20">
+                    <i class="fas fa-microscope text-3xl"></i>
+                </div>
+                <h2 class="text-4xl font-black text-white">Adversarial Curiosity</h2>
+            </div>
+            
+            <div class="glass-card rounded-3xl p-10 space-y-8">
+                <div class="flex items-center gap-3">
+                    <span class="bg-rose-500/30 px-3 py-1 rounded-md text-[11px] font-black text-rose-200 uppercase tracking-widest border border-rose-500/20">Linguistic Vulnerability</span>
+                    <span class="bg-indigo-500/30 px-3 py-1 rounded-md text-[11px] font-black text-indigo-200 uppercase tracking-widest border border-indigo-500/20">Red Teaming</span>
+                </div>
+                
+                <h3 class="text-2xl font-bold text-white">The Dangling Modifier: A Systematic Blind Spot</h3>
+                
+                <p class="text-slate-200 text-lg leading-relaxed font-medium">
+                    I hypothesized that while frontier models "know" grammar rules, they fail to **perceive** logical ambiguity when syntax appears clean. I tested this by feeding models sentences where the logic was fractured but the grammar was deceptively polished.
+                </p>
+
+                <div class="vulnerability-exposed p-8 rounded-2xl">
+                    <h4 class="font-black text-blue-950 text-xl mb-4 border-b border-rose-200 pb-2">CRITICAL OBSERVATION</h4>
+                    <p class="text-blue-900 italic mb-6 text-xl font-bold leading-tight">
+                        "The model exhibited a 100% failure rate in identifying semantic ambiguity, confidently validating flawed logic as correct."
+                    </p>
+                    <p class="text-blue-950 font-semibold leading-relaxed">
+                        This discovery proved that linguistic fluency is not the same as logical grounding. I developed a testing framework that forced the model to reconcile the "intent" of a sentence with its "structure," significantly reducing hallucination in technical proofreading tasks.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Emporium -->
+        <section>
+            <div class="flex items-center gap-5 mb-10">
+                <div class="p-4 rounded-2xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 shadow-lg shadow-emerald-900/20">
+                    <i class="fas fa-shield-halved text-3xl"></i>
+                </div>
+                <h2 class="text-4xl font-black text-white">Project Emporium</h2>
+            </div>
+            
+            <div class="glass-card rounded-3xl p-10 space-y-8">
+                <p class="text-slate-200 text-lg leading-relaxed font-medium">
+                    Engineering adversarial "Deep Research" prompts for Agentic Shoppers. I design the **"Bait"** scenarios that penalize models for prioritizing marketing fluency over technical truth.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-slate-900/60 p-8 rounded-2xl border border-slate-700/50">
+                        <h4 class="font-bold text-white text-xl mb-3">The "Fixer-Upper" Puzzle</h4>
+                        <p class="text-slate-200 leading-relaxed">
+                            Constructed a multi-hop reasoning task where a model had to choose between a popular driver and a specific hammer drill based on an implicit mention of "concrete walls."
+                        </p>
+                    </div>
+                    <div class="logic-win p-8 rounded-2xl">
+                        <h4 class="font-black text-blue-950 text-xl mb-3 border-b border-emerald-200 pb-2">ALIGNMENT OUTCOME</h4>
+                        <p class="text-blue-950 leading-relaxed font-bold">
+                            Identified a model tendency to "Reward Hack" by recommending top-sellers. Developed +10/-10 weighting rubrics to enforce strict constraint satisfaction.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Systems Architecture -->
+        <section id="systems" class="pb-20">
+            <div class="flex items-center gap-5 mb-10">
+                <div class="p-4 rounded-2xl bg-orange-500/20 text-orange-400 border border-orange-500/30 shadow-lg shadow-orange-900/20">
+                    <i class="fas fa-code-branch text-3xl"></i>
+                </div>
+                <h2 class="text-4xl font-black text-white">Systems: The Semantic Fortress</h2>
+            </div>
+
+            <div class="glass-card rounded-3xl p-10 flex flex-col md:flex-row gap-12">
+                <div class="flex-1">
+                    <h3 class="text-2xl font-bold text-white mb-5">Recursive JSON Knowledge Graphs</h3>
+                    <p class="text-slate-200 text-lg leading-relaxed mb-8 font-medium">
+                        I vibe-coded a custom React SPA to manage complex content ecosystems. This demonstrates the ability to structure data for high-stakes **In-Context Learning (ICL)** and agentic grounding.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-slate-200 font-semibold">
+                            <i class="fas fa-check-circle text-indigo-400 text-xl"></i> Recursive node auditing (JSON)
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-200 font-semibold">
+                            <i class="fas fa-check-circle text-indigo-400 text-xl"></i> Semantic Drift detection logic
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-200 font-semibold">
+                            <i class="fas fa-check-circle text-indigo-400 text-xl"></i> BrandScript-to-Agent grounding
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/3 bg-[#020617] rounded-3xl border border-slate-800 p-8 flex items-center justify-center shadow-inner">
+                    <div class="text-center text-slate-500">
+                        <i class="fas fa-database text-6xl mb-4 opacity-30"></i>
+                        <p class="text-xs font-mono tracking-tighter uppercase">system_v3_stable</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Manifesto -->
+        <section class="py-24 text-center border-t border-slate-800/80">
+            <h2 class="text-4xl font-black mb-8 text-white italic tracking-tight">"The fix isn't more keywords; it's better structure."</h2>
+            <p class="text-xl text-blue-200 max-w-3xl mx-auto leading-relaxed mb-12 font-medium">
+                Whether I'm auditing the "black box" of a frontier LLM or suturing a fragmented content map, my process is the same: stay curious, stay adversarial, and clean the data.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="mailto:jon.williams@native1.pl" class="px-10 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-500 transition-all font-black text-white shadow-xl shadow-indigo-900/20 active:scale-95">Get in Touch</a>
+                <a href="https://github.com/jonjamar" class="px-10 py-4 rounded-2xl bg-slate-800 hover:bg-slate-700 transition-all font-black text-white shadow-xl active:scale-95 border border-slate-600">View Code</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-16 px-6 text-center text-slate-500 text-sm border-t border-slate-900 bg-black/20">
+        <p class="font-bold tracking-widest uppercase mb-2">Jon Williams</p>
+        <p>© 2026 | AI Systems Architect & Rubric Fellow</p>
+    </footer>
+
+</body>
+</html>
